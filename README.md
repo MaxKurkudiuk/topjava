@@ -4,126 +4,126 @@
 Java Enterprise Online Project
 ===============================
 
-Наиболее востребованные технологии /инструменты / фреймворки Java Enterprise:
+Найбільш затребувані технології/інструменти/фреймворки Java Enterprise:
 Maven/ Spring/ Security/ JPA(Hibernate)/ REST(Jackson)/ Bootstrap(CSS)/ jQuery + plugins.
 
-- [Вступительное занятие](https://github.com/JavaOPs/topjava)
-- [Описание и план проекта](https://github.com/JavaOPs/topjava/blob/master/description.md)
+- [Вступне заняття](https://github.com/JavaOPs/topjava)
+- [Опис і план проєкту](https://github.com/JavaOPs/topjava/blob/master/description.md)
 - [Wiki](https://github.com/JavaOPs/topjava/wiki)
 - [Wiki Git](https://github.com/JavaOPs/topjava/wiki/Git)
 - [Wiki IDEA](https://github.com/JavaOPs/topjava/wiki/IDEA)
-- [Демо разрабатываемого приложения](http://topjava.herokuapp.com/)
+- [Демо розроблюваного застосунку](http://topjava.herokuapp.com/)
 
-#### 21.06: Старт проекта
-- Начало проверки [вступительного задания](https://github.com/JavaOPs/topjava#-Домашнее-задание-hw0)
+#### 21.06: Старт проєкту
+- Початок перевірки [вступного завдання](https://github.com/JavaOPs/topjava#-Домашнее-задание-hw0)
 
-#### 28.06: 1-е занятие
-- Разбор домашнего задания вступительного занятия (вместе с Optional)
-- Обзор используемых в проекте технологий. Интеграция ПО
+#### 28.06: 1-е заняття
+- Розбір домашнього завдання вступного заняття (разом з Optional)
+- Огляд використовуваних у проєкті технологій. Інтеграція ПЗ
 - Maven
-- WAR. Веб-контейнер Tomcat. Сервлеты
-- Логирование
-- Уровни и зависимости логгирования. JMX
-- Домашнее задание 1-го занятия (HW1 + Optional)
+- WAR. Веб-контейнер Tomcat. Сервлети
+- Логування
+- Рівні і залежності логування. JMX
+- Домашнє завдання 1-го заняття (HW1 + Optional)
 
-#### 05.07: 2-е занятие
-- Разбор домашнего задания HW1 + Optional
-- Библиотека vs Фреймворк. Стандартные библиотеки Apache Commons, Guava
-- Слои приложения. Создание каркаса приложения
-- Обзор Spring Framework. Spring Context
-- Пояснения к HW2. Обработка Autowired
-- Домашнее задание (HW2 + Optional)
+#### 05.07: 2-е заняття
+- Розбір домашнього завдання HW1 + Optional
+- Бібліотека vs Фреймворк. Стандартні бібліотеки Apache Commons, Guava
+- Шари застосунку. Створення каркасу застосунку
+- Огляд Spring Framework. Spring Context
+- Пояснення до HW2. Обробка Autowired
+- Домашнє завдання (HW2 + Optional)
 
-#### 12.07: 3-е занятие
-- Разбор домашнего задания HW2 + Optional
-- Жизненный цикл Spring контекста
-- Тестирование через JUnit
+#### 12.07: 3-е заняття
+- Розбір домашнього завдання HW2 + Optional
+- Життєвий цикл Spring контексту
+- Тестування через JUnit
 - Spring Test
-- Базы данных. Обзор NoSQL и Java persistence solution без ORM
-- Настройка Database в IDEA
-- Скрипты инициализации базы. Spring Jdbc Template
-- Подготовка тестовых данных и тестирование UserService
-- Логирование тестов
-- Домашнее задание (HW3 + Optional)
+- Бази даних. Огляд NoSQL і Java persistence solution без ORM
+- Налаштування Database в IDEA
+- Скрипти ініціалізації бази. Spring Jdbc Template
+- Підготовка тестових даних і тестування UserService
+- Логування тестів
+- Домашнє завдання (HW3 + Optional)
 
-#### 19.07: 4-е занятие
-- Разбор домашнего задания HW3 + Optional
-- Методы улучшения качества кода
-- Spring: инициализация и популирование DB
-- Подмена контекста при тестировании
+#### 19.07: 4-е заняття
+- Розбір домашнього завдання HW3 + Optional
+- Методи покращення якості коду
+- Spring: ініціалізація і популювання DB
+- Підміна контексту при тестуванні
 - ORM. Hibernate. JPA
-- Поддержка HSQLDB
-- Домашнее задание (HW4 + Optional)
+- Підтримка HSQLDB
+- Домашнє завдання (HW4 + Optional)
 
-#### 26.07: 5-е занятие
-- Разбор вопросов
-- Разбор домашнего задания HW4 + Optional
-- Транзакции
-- Профили Maven и Spring
-- Пул коннектов
+#### 26.07: 5-е заняття
+- Розбір питань
+- Розбір домашнього завдання HW4 + Optional
+- Транзакції
+- Профілі Maven і Spring
+- Пул коннектів
 - Spring Data JPA
-- Spring кэш
-- Домашнее задание (HW5 + Optional)
+- Spring кеш
+- Домашнє завдання (HW5 + Optional)
 
-#### 02.08: 6-е занятие
-- Разбор домашнего задания HW5 + Optional
-- Кэш Hibernate
+#### 02.08: 6-е заняття
+- Розбір домашнього завдання HW5 + Optional
+- Кеш Hibernate
 - Spring Web
 - JPS, JSTL, internationalization
-- Динамическое изменение профиля при запуске
-- Конфигурирование Tomcat через maven plugin. Jndi-lookup
+- Динамічна зміна профілю при запуску
+- Конфігурування Tomcat через maven plugin. Jndi-lookup
 - Spring Web MVC
 - Spring Internationalization
-- Домашнее задание (HW6 + Optional)
+- Домашнє завдання (HW6 + Optional)
 
-#### Большое ДЗ + выпускной проект + подтягиваем "хвосты".
+#### Велике ДЗ + випускний проєкт + підтягування "хвостів".
 
-#### 16.08: 7-е занятие
-- Разбор домашнего задания HW6 + Optional
-- Автогенерация DDL по модели
-- Тестирование Spring MVC
-- REST контроллеры
-- Тестирование REST контроллеров. Jackson
-- jackson-datatype-hibernate. Тестирование через матчеры
-- Тестирование через SoapUi. UTF-8
-- Домашнее задание (HW7 + Optional)
+#### 16.08: 7-е заняття
+- Розбір домашнього завдання HW6 + Optional
+- Автогенерація DDL за моделлю
+- Тестування Spring MVC
+- REST контролери
+- Тестування REST контролерів. Jackson
+- jackson-datatype-hibernate. Тестування через матчери
+- Тестування через SoapUi. UTF-8
+- Домашнє завдання (HW7 + Optional)
 
-#### 23.08: 8-е занятие
-- Разбор домашнего задания HW7 + Optional
-- WebJars. jQuery и JavaScript frameworks
+#### 23.08: 8-е заняття
+- Розбір домашнього завдання HW7 + Optional
+- WebJars. jQuery і JavaScript frameworks
 - Bootstrap
 - AJAX. Datatables. jQuery
 - jQuery notifications plugin
-- Добавление Spring Security
-- Домашнее задание (HW8 + Optional)
+- Додавання Spring Security
+- Домашнє завдання (HW8 + Optional)
 
-#### 30.08: 9-е занятие
-- Разбор домашнего задания HW8 + Optional
+#### 30.08: 9-е заняття
+- Розбір домашнього завдання HW8 + Optional
 - Spring Binding
 - Spring Validation
-- Перевод DataTables на Ajax
+- Перехід DataTables на Ajax
 - Форма login / logout
-- Реализация собственного провайдера авторицазии
-- Принцип работы Spring Security. Проксирование
+- Реалізація власного провайдера авторизації
+- Принцип роботи Spring Security. Проксування
 - Spring Security Test
 - Cookie. Session
-- Домашнее задание (HW9 + Optional)
+- Домашнє завдання (HW9 + Optional)
 
-#### 06.09: 10-е занятие
-- Разбор домашнего задания HW10 + Optional
+#### 06.09: 10-е заняття
+- Розбір домашнього завдання HW10 + Optional
 - Spring Security Taglib. Method Security Expressions
-- Интерсепторы. Редактирование профиля. JSP tag files
-- Форма регистрации
-- Обработка исключений в Spring
+- Інтерсептори. Редагування профілю. JSP tag files
+- Форма реєстрації
+- Обробка виключень у Spring
 - Encoding password
-- Защита от межсайтовой подделки запросов (CSRF)
-- Домашнее задание (HW10)
+- Захист від міжсайтової підробки запитів (CSRF)
+- Домашнє завдання (HW10)
 
-#### 13.09: 11-е занятие
-- Разбор домашнего задания HW10 + Optional
+#### 13.09: 11-е заняття
+- Розбір домашнього завдання HW10 + Optional
 - Рефакторинг
-- Фильтруем JSON через @JsonView 
-- Деплой [приложения в Heroku](http://topjava.herokuapp.com)
-- Возможные доработки приложения
-- Опрос участников проекта
-- Домашнее задание по проекту: составление резюме
+- Фільтруємо JSON через @JsonView 
+- Деплой [застосунку в Heroku](http://topjava.herokuapp.com)
+- Можливі доопрацювання застосунку
+- Опитування учасників проєкту
+- Домашнє завдання по проєкту: складання резюме
